@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV – Steven Kuusik</title>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Open Sans', sans-serif;
+      background: #ffffff;
+      margin: 0;
+      padding: 40px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .cv-container {
+      background: #ffffff;
+      width: 1200px;
+      border-radius: 6px;
+      padding: 30px;
+      box-sizing: border-box;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+      border: 2px solid #3da0ff;
+    }
+
+    .top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 20px;
+      margin-bottom: 20px;
+    }
+
+    .profile {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+    .profile img {
+      width: 70px;
+      height: 70px;
+    }
+    .profile-info h2 {
+      margin: 0;
+      font-size: 22px;
+      font-weight: 700;
+      color: #222;
+    }
+    .profile-info {
+      font-size: 14px;
+      color: #444;
+    }
+    .contact-row {
+      margin-top: 6px;
+    }
+    .contact-row span {
+      margin-right: 15px;
+    }
+
+    .licenses {
+      text-align: right;
+      font-size: 14px;
+      color: #444;
+    }
+    .licenses h3 {
+      margin: 0 0 5px 0;
+      font-size: 16px;
+      font-weight: 600;
+      color: #333;
+    }
+
+    .stars {
+      margin-top: 10px;
+      font-size: 22px;
+      color: #ccc;
+      
+    }
+    .stars .filled {
+      color: gold;
+    }
+
+    .content {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 20px;
+    }
+
+    .left, .right {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .section {
+      background: #f0f0f0;
+      border-radius: 6px;
+      padding: 15px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    }
+    .section h3 {
+      margin-top: 0;
+      font-size: 16px;
+      font-weight: 600;
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 6px;
+      margin-bottom: 10px;
+      color: #333;
+    }
+    .section p {
+      margin: 6px 0;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    .chart-img {
+      width: 100%;
+      border-radius: 6px;
+    }
+
+    .social {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 30px;
+      margin-top:  50px;
+    }
+    .social img {
+      height: 45px;
+      cursor: pointer;
+      transition: transform 0.2s ease;
+    }
+    .social img:hover {
+      transform: scale(1.05);
+    }
+
+    @media (max-width: 480px) {
+  body {
+    padding: 10px;
+  }
+
+  .cv-container {
+    width: 100%; 
+    padding: 15px;
+  }
+
+  .top {
+    flex-direction: column; 
+    align-items: flex-start;
+  }
+
+  .content {
+    grid-template-columns: 1fr;
+  }
+
+  .profile img {
+    width: 60px;
+    height: 60px;
+  }
+
+  .profile-info h2 {
+    font-size: 18px;
+  }
+
+  .section {
+    padding: 10px;
+  }
+
+  .section h3 {
+    font-size: 14px;
+  }
+
+  .section p {
+    font-size: 13px;
+  }
+
+  .social {
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+  }
+
+  .social img {
+    height: 35px;
+  }
+}
+
+  </style>
+</head>
+<body>
+  <div class="cv-container">
+
+    <div class="top">
+      <div class="profile">
+        <img src="Spongebob.png" alt="Profiil">
+        <div class="profile-info">
+          <h2>Steven Kuusik</h2>
+          <div class="contact-row">Tallinn</div>
+          <div class="contact-row">
+            <span>📞 56993559</span>
+            <span>✉️ kuusiksteven@gmail.com</span>
+          </div>
+          <div class="contact-row">📍 Siidisaba tn 7, Tallinn</div>
+          <div class="stars">
+            <span class="filled">★</span>
+            <span class="filled">★</span>
+            <span class="filled">★</span>
+            <span class="filled">★</span>
+            <span class="filled">★</span>
+          </div>
+        </div>
+      </div>
+      <div class="licenses">
+        <h3>Juhiload</h3>
+        B, A1
+      </div>
+    </div>
+    <div class="content">
+      <div class="left">
+        <div class="section">
+          <h3>Keeleoskus</h3>
+          <p>Eesti — emakeel</p>
+          <p>Inglise — heal tasemel</p>
+        </div>
+
+        <div class="section">
+          <h3>Arvutioskused</h3>
+          <p>Mastercam — keskmine</p>
+          <p>MS Word, Excel — keskmine</p>
+          <p>Solid Edge — keskmine</p>
+        </div>
+
+        <div class="section">
+          <h3>Huvialad</h3>
+          <p>Klassikaline jõutõstmine</p>
+        </div>
+ 
+        <img class="chart-img" src="image 1.png" alt="Pilt">
+        <div class="social">
+        </div>
+      </div>
+
+      <div class="margin-right">
+        <div class="section">
+          <h3>Hariduskäik</h3>
+          <p><strong>Tallinna Tehnikakõrgkool</strong> — 2023</p>
+          <p><strong>Hiiumaa Gümnaasium</strong> — 2020–2022</p>
+          <p><strong>Palade põhikool</strong> — 2017–2019</p>
+          <p><strong>Käina kool</strong> — 2010–2016</p>
+        </div>
+
+        <div class="section">
+          <h3>Töökogemus</h3>
+          <p><strong>WÜRTH AS</strong> — Laotööline (2024)<br>
+          Komplekteerimine, pakkendamine</p>
+          <p><strong>Tariston AS</strong> — Teetööline (2021)<br>
+          Teedeehitus</p>
+        </div>
+
+        <div class="right">
+  <div class="section">
+    <h3>Täiendav info</h3>
+    <p><b>Tugevad küljed:</b> Õpihimu, kohusetundlikkus, kannatlikkus, meeldib meeskonnatöö</p>
+    <p><b>Nõrgad küljed:</b> Vähe kogemust paljude pinkidega (koolis ainult Haasi freespingid ja treipingid)</p>
+    <p><b>Ajateenistus:</b> Läbitud 2022–2023</p>
+    <p><b>Praktikale võimalik astuda:</b> 9.06.2025 – 7.07.2025</p>
+  </div>
+  <div class="social">
+    <a href="https://instagram.com" target="_blank">
+      <img src="Instagram Button.png" alt="Instagram">
+    </a>
+    <a href="https://facebook.com" target="_blank">
+      <img src="Facebooki ikoon.png" alt="Facebook">
+    </a>
+  </div>
+</div>
+
